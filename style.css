@@ -1,0 +1,81 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #e8f5e9; /* light green background */
+  color: #2e7d32;       /* deep green text */
+}
+
+header {
+  background: #1b5e20;  /* dark green */
+  color: #ffffff;
+  padding: 1em;
+  text-align: center;
+}
+
+nav a {
+  margin: 0 15px;
+  color: #c8e6c9;       /* soft green */
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  text-decoration: underline;
+  color: #a5d6a7;
+}
+
+.hero img {
+  width: 100%;
+  height: auto;
+  margin-top: 10px;
+  border-bottom: 5px solid #388e3c;
+}
+
+.content {
+  padding: 2em;
+  text-align: center;
+}
+
+button {
+  background-color: #66bb6a;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #43a047;
+}
+
+.gallery {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 2em;
+  flex-wrap: wrap;
+}
+
+.gallery img {
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  transition: transform 0.3s ease;
+  border: 3px solid #81c784;
+}
+
+.gallery img:hover {
+  transform: scale(1.05);
+}
+
+footer {
+  background: #1b5e20;
+  color: white;
+  text-align: center;
+  padding: 1em;
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+}
